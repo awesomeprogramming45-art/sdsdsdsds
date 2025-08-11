@@ -1,0 +1,110 @@
+{
+
+  "facebook": {
+      "users": {
+          "postCount": 790,
+          "postCountByUsername": {
+              "postCountByUsername": {
+                "FBC (Fana Broadcasting Corporate S.C.) was live.": 272,
+                "Ethiopian DJ የኢትዮጵያ ሙዚቃ created an event.": 108,
+                "Mekdes Zinab is in USA.": 19,
+                "Page · Media/news company": 182,
+                "Page · TV channel": 271,
+                "Page · News & media website": 271,
+                "Page · Local business": 271,
+                "Page · Entertainment website": 271,
+                "FBC (Fana Broadcasting Corporate S.C.) updated their cover photo.": 6,
+                "Rádio MEC and EBC": 37,
+                "Rádio MEC Verified account": 10,
+                "Rádio MECVerified account and EBC": 39,
+                "Agência BrasilVerified account and EBC": 24,
+                "ETHIO TV and Yehabesha": 2,
+                "የሀበሻ": 1,
+                "የሀበሻ and Yehabesha": 15
+            }
+          }
+      },
+      "pages": {
+          "postCount": 50924,
+          "postCountByUsername": {
+              "INSA- የኢንፎርሜሽን መረብ ደህንነት አስተዳደር Verified account": 27,
+              "FBC (Fana Broadcasting Corporate S.C.) Verified account": 9885,
+              "FBC (Fana Broadcasting Corporate S.C.)Verified account was live.": 278,
+              "EBC-መዝናኛ Verified account": 23,
+              "EBC-መዝናኛVerified account is in Harari Region.": 4,
+              "EBC-መዝናኛVerified account was live.": 2,
+              "Mereja TV": 1185,
+              "Ethio 360 Media": 1231,
+              "EBC Verified account": 9958,
+              "TV BrasilVerified account and EBC": 36,
+              "FBC (Fana Broadcasting Corporate S.C.)Verified account is live now.": 40,
+              "FBC (Fana Broadcasting Corporate S.C.)Verified account updated their cover photo.": 4,
+              "Yeneta tube የኔታ  ቲዩብ": 8321,
+              "Ethiopian DJ የኢትዮጵያ ሙዚቃ": 9412,
+              "Yehabesha": 8672,
+              "Yehabesha is live now.": 1,
+              "Yehabesha was live.": 7,
+              "Habesha lovers  and Yehabesha": 15,
+              "FBC (Fana Broadcasting Corporate S.C.) is live now.": 24
+          }
+      }
+  },
+  "twitter": {
+    "scrapingSessions": 13987,
+    "usernames": [
+        "@AbiyAhmedAli",
+        "@martinplaut",
+        "@sajid_nadeem78",
+        "@TsedaleLemma",
+        "@seyoum_teshome",
+        "@reda_getachew",
+        "@MapEthiopia",
+        "@BarackObama",
+        "@addisstandard",
+        "@EliasMeseret",
+        "@addismaleda",
+        "@TheReporterET",
+        "@dagmawi_belay",
+        "@OscarNtuli9",
+        "@itsEritrea",
+        null
+    ],
+    "scrapingSessionsByUsername": {
+        "@AbiyAhmedAli": 1,
+        "@martinplaut": 1,
+        "@sajid_nadeem78": 1,
+        "@TsedaleLemma": 1,
+        "@seyoum_teshome": 1,
+        "@reda_getachew": 1,
+        "@MapEthiopia": 1,
+        "@BarackObama": 1,
+        "@addisstandard": 1,
+        "@EliasMeseret": 1,
+        "@addismaleda": 1,
+        "@TheReporterET": 1,
+        "@dagmawi_belay": 1,
+        "@OscarNtuli9": 1,
+        "@itsEritrea": 1,
+        "undefined": 1
+    },
+    "totalTweetCount": 188637,
+    "tweetCountByUsername": {
+        "@AbiyAhmedAli": 10376,
+        "@martinplaut": 10344,
+        "@sajid_nadeem78": 12450,
+        "@TsedaleLemma": 10371,
+        "@seyoum_teshome": 14384,
+        "@reda_getachew": 11270,
+        "@MapEthiopia": 14,
+        "@BarackObama": 329,
+        "@addisstandard": 271,
+        "@EliasMeseret": 339,
+        "@addismaleda": 168,
+        "@TheReporterET": 40,
+        "@dagmawi_belay": 4218,
+        "@OscarNtuli9": 6192,
+        "@itsEritrea": 2030,
+        "undefined": 105841
+    }
+}
+}
